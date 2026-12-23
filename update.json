@@ -1,30 +1,32 @@
 {
   "schema": 1,
   "app": "driver-studio-next",
-  "version": "3.0.0-beta.4.1",
+  "version": "3.0.0-beta.5",
   "release_date": "2026-12-23",
   "channel": "stable",
   "changelog": {
     "added": [
-      "新增应用内升级:帮助菜单检查更新、自动检查提醒标识、下载进度与安装确认、经启动器安全安装",
-      "CANopen 总线页增强:PDO 配置读取、对象字典界面、总线报文解码与仿真从站差异段"
+      "应用内升级新增内网 SMB 下载源:内网环境自动升级直接从公司文件服务器拉包,不再依赖公网直链"
     ],
     "changed": [
-      "发版产物收敛:绿色 zip 退役,对外发布为安装版 Setup 单件(修正 beta.4 changelog 的两形态表述)",
-      "发布链代理常量与安装包系统依赖白名单修正"
+      "安装确认流程简化:安装前校验改为本地完整性检查,断网也可完成升级",
+      "升级下载源策略:公网直链与内网路径按网络环境自适应排序"
     ],
-    "fixed": [],
+    "fixed": [
+      "升级提醒徽标在帮助菜单上的位置与尺寸修正",
+      "简易模式标题栏补全视图/设置/帮助菜单,与专业版一致"
+    ],
     "removed": []
   },
   "packages": [
     {
-      "name": "DriverStudio-Setup-3.0.0-beta.4.1.exe",
+      "name": "DriverStudio-Setup-3.0.0-beta.5.exe",
       "kind": "installer",
       "os": "win-x64",
-      "size": 136945630,
-      "sha256": "be08077ddd1bc11100e3a91160dbdfde8f9f2e89fe2e0e645d1f8d372b59abd2",
+      "size": 137616556,
+      "sha256": "ca32cbd3b5388697523e465d40c6541b504912c9fbf52e28ca25a8ea5ce5dd69",
       "urls": [
-        "https://github.com/LSR-Update/driver-studio-next-Release/releases/download/v3.0.0-beta.4.1/DriverStudio-Setup-3.0.0-beta.4.1.exe"
+        "https://github.com/LSR-Update/driver-studio-next-Release/releases/download/v3.0.0-beta.5/DriverStudio-Setup-3.0.0-beta.5.exe"
       ],
       "manual": "https://zcnrg1e5hv0a.feishu.cn/docx/AevNdf2e2ovt5QxOVMzc80NAnEd"
     }
@@ -32,7 +34,7 @@
   "intranet": {
     "base": "\\\\172.16.130.30\\驱动研发项目文件\\06_PC工具\\updates\\DriverStudioV3",
     "packages": [
-      "DriverStudio-Setup-3.0.0-beta.4.1.exe"
+      "DriverStudio-Setup-3.0.0-beta.5.exe"
     ]
   }
 }
