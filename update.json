@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "app": "driver-studio-next",
+  "version": "3.0.0-beta.4.1",
+  "release_date": "2026-12-23",
+  "channel": "stable",
+  "changelog": {
+    "added": [
+      "新增应用内升级:帮助菜单检查更新、自动检查提醒标识、下载进度与安装确认、经启动器安全安装",
+      "CANopen 总线页增强:PDO 配置读取、对象字典界面、总线报文解码与仿真从站差异段"
+    ],
+    "changed": [
+      "发版产物收敛:绿色 zip 退役,对外发布为安装版 Setup 单件(修正 beta.4 changelog 的两形态表述)",
+      "发布链代理常量与安装包系统依赖白名单修正"
+    ],
+    "fixed": [],
+    "removed": []
+  },
+  "packages": [
+    {
+      "name": "DriverStudio-Setup-3.0.0-beta.4.1.exe",
+      "kind": "installer",
+      "os": "win-x64",
+      "size": 136945630,
+      "sha256": "be08077ddd1bc11100e3a91160dbdfde8f9f2e89fe2e0e645d1f8d372b59abd2",
+      "urls": [
+        "https://github.com/LSR-Update/driver-studio-next-Release/releases/download/v3.0.0-beta.4.1/DriverStudio-Setup-3.0.0-beta.4.1.exe"
+      ],
+      "manual": "https://zcnrg1e5hv0a.feishu.cn/docx/AevNdf2e2ovt5QxOVMzc80NAnEd"
+    }
+  ],
+  "intranet": {
+    "base": "\\\\172.16.130.30\\驱动研发项目文件\\06_PC工具\\updates\\DriverStudioV3",
+    "packages": [
+      "DriverStudio-Setup-3.0.0-beta.4.1.exe"
+    ]
+  }
+}
