@@ -1,32 +1,30 @@
 {
   "schema": 1,
   "app": "driver-studio-next",
-  "version": "3.0.0-beta.5",
-  "release_date": "2026-12-23",
+  "version": "3.0.0-beta.6",
+  "release_date": "2026-12-24",
   "channel": "stable",
   "changelog": {
-    "added": [
-      "应用内升级新增内网 SMB 下载源:内网环境自动升级直接从公司文件服务器拉包,不再依赖公网直链"
-    ],
+    "added": [],
     "changed": [
-      "安装确认流程简化:安装前校验改为本地完整性检查,断网也可完成升级",
-      "升级下载源策略:公网直链与内网路径按网络环境自适应排序"
+      "内网升级链路校验补强:清单内网基目录使用前做形态校验,非法时剔除候选并给出诊断",
+      "启动器字符编码转换收敛为共享实现"
     ],
     "fixed": [
-      "升级提醒徽标在帮助菜单上的位置与尺寸修正",
-      "简易模式标题栏补全视图/设置/帮助菜单,与专业版一致"
+      "升级下载源校验收紧:内网路径白名单改为标准 UNC 形态,协议相对地址不再误判",
+      "升级包大小未知的下载不再出现空跳的进度显示"
     ],
     "removed": []
   },
   "packages": [
     {
-      "name": "DriverStudio-Setup-3.0.0-beta.5.exe",
+      "name": "DriverStudio-Setup-3.0.0-beta.6.exe",
       "kind": "installer",
       "os": "win-x64",
-      "size": 137616556,
-      "sha256": "ca32cbd3b5388697523e465d40c6541b504912c9fbf52e28ca25a8ea5ce5dd69",
+      "size": 137616614,
+      "sha256": "7eb9eb2536580bb28189a56c151592a51e82e854661875d6891dfe764503f62d",
       "urls": [
-        "https://github.com/LSR-Update/driver-studio-next-Release/releases/download/v3.0.0-beta.5/DriverStudio-Setup-3.0.0-beta.5.exe"
+        "https://github.com/LSR-Update/driver-studio-next-Release/releases/download/v3.0.0-beta.6/DriverStudio-Setup-3.0.0-beta.6.exe"
       ],
       "manual": "https://zcnrg1e5hv0a.feishu.cn/docx/AevNdf2e2ovt5QxOVMzc80NAnEd"
     }
@@ -34,7 +32,7 @@
   "intranet": {
     "base": "\\\\172.16.130.30\\驱动研发项目文件\\06_PC工具\\updates\\DriverStudioV3",
     "packages": [
-      "DriverStudio-Setup-3.0.0-beta.5.exe"
+      "DriverStudio-Setup-3.0.0-beta.6.exe"
     ]
   }
 }
